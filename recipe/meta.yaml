@@ -19,6 +19,7 @@ requirements:
     - python {{ python_min }}
     - nose
     - pip
+    - setuptools
   run:
     - python >={{ python_min }}
 
